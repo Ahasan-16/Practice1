@@ -1,0 +1,25 @@
+
+#box{
+
+    height: 150px;
+    width: 150px;
+    background-image: url(/assets/images/download.png);
+    background-size: cover;
+    
+}
+b{
+    display: inline-block;
+}
+a{
+    text-decoration: none;
+    color: #0077ff;
+    
+}
+#rld{
+    
+    color: white;
+    background-color: blue;
+    margin-right: 550px;
+
+}
+
